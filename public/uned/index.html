@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presentaciones · UNED</title>
+  <meta name="description" content="Presentaciones de los temas de cada asignatura, por Unai Guerra.">
+  <style>
+    :root { color-scheme: dark; --bg: #0a0a0b; --ink: #ecebe6; --dim: #8a8983; --line: #222225; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: var(--bg); color: var(--ink); font: 17px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 12vh 24px 10vh; }
+    header { margin-bottom: 72px; }
+    header p { color: var(--dim); font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { font-size: clamp(40px, 7vw, 72px); line-height: 1; letter-spacing: -.03em; font-weight: 600; margin-top: 12px; }
+    section { margin-bottom: 56px; }
+    h2 { font-size: 14px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--c); padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+    ol { list-style: none; }
+    li a { display: grid; grid-template-columns: 48px 1fr auto; align-items: baseline; gap: 12px; padding: 18px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+    .n { font: 500 14px ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--dim); }
+    .t { font-size: 20px; }
+    .go { color: var(--dim); transition: transform .2s, color .2s; }
+    li a:hover .t, li a:focus-visible .t { color: var(--c); }
+    li a:hover .go, li a:focus-visible .go { color: var(--c); transform: translateX(4px); }
+    footer { color: var(--dim); font-size: 14px; margin-top: 80px; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>UNED</p>
+      <h1>Presentaciones</h1>
+    </header>
+    <section style="--c:#4cc9f0">
+      <h2>Fundamentos Algebraicos para la IA</h2>
+      <ol>
+        <li><a href="./algebra/tema-1/"><span class="n">01</span><span class="t">Escalares</span><span class="go">→</span></a></li>
+        <li><a href="./algebra/tema-2/"><span class="n">02</span><span class="t">Tensores, matrices y vectores</span><span class="go">→</span></a></li>
+      </ol>
+    </section>
+    <section style="--c:#ffb547">
+      <h2>Fundamentos de Cálculo para la IA</h2>
+      <ol>
+        <li><a href="./calculo/tema-1/"><span class="n">01</span><span class="t">Los números reales</span><span class="go">→</span></a></li>
+        <li><a href="./calculo/tema-2/"><span class="n">02</span><span class="t">Funciones</span><span class="go">→</span></a></li>
+      </ol>
+    </section>
+    <section style="--c:#3cff8f">
+      <h2>Fundamentos de Computadores</h2>
+      <ol>
+        <li><a href="./computadores/tema-1/"><span class="n">01</span><span class="t">Representación de la información y estructura básica de un computador</span><span class="go">→</span></a></li>
+      </ol>
+    </section>
+    <section style="--c:#a78bfa">
+      <h2>Lógica y Estructuras Discretas</h2>
+      <ol>
+        <li><a href="./logica/tema-1/"><span class="n">01</span><span class="t">Lógica proposicional</span><span class="go">→</span></a></li>
+      </ol>
+    </section>
+    <footer>Usa ← → o haz clic para avanzar. <a href="/">unaiguerra.dev</a></footer>
+  </main>
+</body>
+</html>
